@@ -4,7 +4,7 @@ My original use case was tweaking language ISO in bulk to have the relevant lang
 
 ------------------------------
 
-==USING THE TOOL==
+USING THE TOOL
 
 1. Copy the files Truenamer.ps1 and Truenamer.bat into the folder containing the files you want to rename.
 2. Double click on Truenamer.bat
